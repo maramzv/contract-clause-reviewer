@@ -235,6 +235,8 @@ Either definition change edits the signed Clause Definitions, so it needs approv
 
 **Both:** the original PRD, owned by Kerrian and Mara together.
 
+**Commits written by Claude Code.** As of December 9, 2026, 64 commits in this repository's history (52 on `main`) are authored as `Claude <noreply@anthropic.com>`, because that is the author Claude Code records. All 64 were made in one Claude Code session directed by Kerrian, and every pull request that carries them was opened from her GitHub account (`kerrian-gordon`): #2, #3, #6 to #16, #18, #20 to #24, #26 to #28 and #30 to #43. They include the CUAD loader and evaluation script (#6, #8 and #12), the signed definitions in the extractor prompt (#13), the results, answer-key and sources write-ups, and the README work. GitHub's contributor counts do not credit these commits to either of us, because that author is not tied to an account. `git log --author=Claude` lists them. Mara's pull requests (#4, #5, #17, #19, #25 and #29) contain no commits authored this way.
+
 ## Repo layout
 
 ```
