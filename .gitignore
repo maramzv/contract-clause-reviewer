@@ -14,6 +14,12 @@ data/cuad/
 cuad_data/
 CUADv1.json
 
+# Evaluation inputs and outputs kept outside git
+test.json
+misses.json
+out_*.json
+clautra-frozen/
+
 # Python
 __pycache__/
 *.py[cod]
